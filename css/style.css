@@ -1,0 +1,68 @@
+.navbar{
+    background-color: #17153B;
+}
+.logo-violet{
+    font-family: Playwrite DE SAS, cursive;
+}
+.nav-link{
+    font-family: EB Garamond, serif;
+}
+#Violet{
+    color: #2E236C;
+    margin-top: 60px;
+    font-family: Playwrite DE SAS, cursive;
+}
+#text{
+    color: #2E236C;
+    font-family: EB Garamond, serif;
+    margin-top: 70px;
+    font-size: 30px;
+}
+#shop{
+    background-color: #2E236C;
+}
+#about{
+    background-color: #433D8B;
+}
+.title{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+.title h2{
+  margin: 0;
+}
+.line{
+  width: 50px;
+  height: 1px;
+  background-color: #17153B;
+}
+#about-title{
+    color: #D4C9BE;
+}
+#para{
+    font-size: 19px;
+    color: #D4C9BE;
+}
+#products{
+    background-color: #F1EFEC;
+}
+#testimonials{
+    background-color: #C8ACD6;
+}
+#testimonials-title{
+    color: #17153B;
+}
+#card-header{
+    background-color: #EDF7BD;
+}
+#card-footer{
+    font-size: 18px;
+}
+#shopping{
+    background-color: #F1EFEC;
+}
+#footer{
+    background-color: #2E236C;
+}
